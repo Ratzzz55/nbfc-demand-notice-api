@@ -1,0 +1,72 @@
+# Environment and credentials
+.env
+.env.local
+.env.*.local
+*.env
+
+# OAuth credentials and tokens (keep these local, never commit)
+oauth-credentials.json
+oauth-token.json
+google-credentials*.json
+!google-credentials-template.json
+
+# Client-specific data files
+notices.json
+Notices.postman_collection.json
+
+# Upload directories (may contain client data)
+uploads/
+pdf_storage/
+split_pdfs/
+courier/
+courier 1/
+
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+.cache/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Temporary files
+*.tmp
+*.temp
+.temp/
+
+# Package manager locks (optional - uncomment if you want to ignore)
+# package-lock.json
+# yarn.lock
+

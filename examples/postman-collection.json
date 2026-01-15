@@ -1,0 +1,58 @@
+{
+	"info": {
+		"_postman_id": "example-collection-id",
+		"name": "Notices API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"description": "Example Postman collection for NBFC Demand Notice API"
+	},
+	"item": [
+		{
+			"name": "Send Demand Notice",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "x-api-key",
+						"value": "{{NBFC_API_KEY}}",
+						"type": "text",
+						"description": "Your NBFC API key"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"templateId\": \"255\",\r\n    \"noticeId\": \"EXAMPLE-001\",\r\n    \"referenceId\": \"REF-0000000001\",\r\n    \"vendor_name\": \"Your Company Name\",\r\n    \"documents\": [\r\n        {\r\n            \"documentId\": \"DOC001\",\r\n            \"documentUrl\": \"https://drive.google.com/uc?export=download&id=EXAMPLE_FILE_ID\",\r\n            \"documentType\": \"notice\"\r\n        }\r\n    ],\r\n    \"additionalData\": {\r\n        \"date_of_notice\": \"01/01/2024\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{NBFC_API_URL}}/api/demandnotice/demand-notice",
+					"host": ["{{NBFC_API_URL}}"],
+					"path": ["api", "demandnotice", "demand-notice"]
+				},
+				"description": "Send a demand notice to the NBFC API endpoint"
+			},
+			"response": []
+		}
+	],
+	"variable": [
+		{
+			"key": "NBFC_API_URL",
+			"value": "https://api.example.com",
+			"type": "string"
+		},
+		{
+			"key": "NBFC_API_KEY",
+			"value": "your_api_key_here",
+			"type": "string"
+		}
+	]
+}
+

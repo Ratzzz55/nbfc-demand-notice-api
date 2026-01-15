@@ -1,0 +1,22 @@
+{
+    "templateId": "255",
+    "noticeId": "EXAMPLE-001",
+    "referenceId": "REF-0000000001",
+    "vendor_name": "Your Company Name",
+    "documents": [
+        {
+            "documentId": "DOC001",
+            "documentUrl": "https://drive.google.com/uc?export=download&id=EXAMPLE_FILE_ID",
+            "documentType": "notice"
+        },
+        {
+            "documentId": "DOC002",
+            "documentUrl": "https://drive.google.com/uc?export=download&id=EXAMPLE_FILE_ID_2",
+            "documentType": "courier_receipt"
+        }
+    ],
+    "additionalData": {
+        "date_of_notice": "01/01/2024"
+    }
+}
+
